@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px 0;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #00b4db, #0083b0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #a0a0c0;
+            margin-bottom: 20px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-size: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .main-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: #0083b0;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #00b4db;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        
+        .card-desc {
+            color: #b0b0d0;
+            line-height: 1.5;
+            flex-grow: 1;
+        }
+        
+        .card-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: linear-gradient(to right, #00b4db, #0083b0);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .card-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 131, 176, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #a0a0c0;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .stats {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Мои HTML-страницы</h1>
+            <p class="subtitle">Навигация по всем HTML-файлам проекта</p>
+            <div class="stats">
+                <div class="stat-box">Всего страниц: 13</div>
+                <div class="stat-box">Стилей CSS: 2</div>
+                <div class="stat-box">Изображений: 1</div>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <div class="card" onclick="window.location.href='1.jpg.html'">
+                <div class="card-icon">🖼️</div>
+                <h3 class="card-title">1.jpg.html</h3>
+                <p class="card-desc">Страница, связанная с изображением 1.jpg. Возможно, содержит изображение или информацию о нём.</p>
+                <a href="1.jpg.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='232.html'">
+                <div class="card-icon">🔢</div>
+                <h3 class="card-title">232.html</h3>
+                <p class="card-desc">Страница с числовым названием. Может содержать тестовые данные или специфический контент.</p>
+                <a href="232.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='about.html'">
+                <div class="card-icon">ℹ️</div>
+                <h3 class="card-title">about.html</h3>
+                <p class="card-desc">Информационная страница "О проекте" или "О авторе". Содержит основную информацию.</p>
+                <a href="about.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='about copy.html'">
+                <div class="card-icon">📋</div>
+                <h3 class="card-title">about copy.html</h3>
+                <p class="card-desc">Копия страницы "about.html". Может содержать изменённую или тестовую версию.</p>
+                <a href="about copy.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='dasha.html'">
+                <div class="card-icon">👤</div>
+                <h3 class="card-title">dasha.html</h3>
+                <p class="card-desc">Персональная страница, возможно, посвящённая человеку с именем Даша.</p>
+                <a href="dasha.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='ii.html'">
+                <div class="card-icon">⚡</div>
+                <h3 class="card-title">ii.html</h3>
+                <p class="card-desc">Краткое название страницы. Может быть сокращением или иметь особое значение.</p>
+                <a href="ii.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='me.html'">
+                <div class="card-icon">🙋</div>
+                <h3 class="card-title">me.html</h3>
+                <p class="card-desc">Страница "О себе". Скорее всего, содержит личную информацию автора проекта.</p>
+                <a href="me.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='meme.html'">
+                <div class="card-icon">😂</div>
+                <h3 class="card-title">meme.html</h3>
+                <p class="card-desc">Страница с мемами или юмористическим контентом. Для развлечения и отдыха.</p>
+                <a href="meme.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='names.html'">
+                <div class="card-icon">📛</div>
+                <h3 class="card-title">names.html</h3>
+                <p class="card-desc">Страница, посвящённая именам. Возможно, содержит список или информацию об именах.</p>
+                <a href="names.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='Screenshot 2025-12-06 160932.p...'">
+                <div class="card-icon">📸</div>
+                <h3 class="card-title">Screenshot</h3>
+                <p class="card-desc">Страница, связанная со скриншотом от 6 декабря 2025 года. Может содержать изображение.</p>
+                <a href="Screenshot 2025-12-06 160932.p..." class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='Test.html'">
+                <div class="card-icon">🧪</div>
+                <h3 class="card-title">Test.html</h3>
+                <p class="card-desc">Тестовая страница. Используется для проверки функционала или экспериментов.</p>
+                <a href="Test.html" class="card-link">Перейти</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='style.css'">
+                <div class="card-icon">🎨</div>
+                <h3 class="card-title">style.css</h3>
+                <p class="card-desc">Основной файл стилей проекта. Содержит CSS-правила для оформления страниц.</p>
+                <a href="style.css" class="card-link">Открыть CSS</a>
+            </div>
+            
+            <div class="card" onclick="window.location.href='names.css'">
+                <div class="card-icon">🖌️</div>
+                <h3 class="card-title">names.css</h3>
+                <p class="card-desc">Дополнительный файл стилей, вероятно, для страницы names.html.</p>
+                <a href="names.css" class="card-link">Открыть CSS</a>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Все файлы проекта | Создано с помощью HTML, CSS | 2025-2026</p>
+            <p style="margin-top: 10px; font-size: 0.8rem;">Для перехода на страницу кликните по карточке или по ссылке "Перейти"</p>
+        </footer>
+    </div>
+
+    <script>
+        // Добавляем возможность клика по всей карточке
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                // Предотвращаем переход при клике на ссылку внутри карточки
+                if (e.target.tagName === 'A') return;
+                const link = this.querySelector('a');
+                if (link) {
+                    window.location.href = link.getAttribute('href');
+                }
+            });
+        });
+    </script>
+</body>
+</html>\

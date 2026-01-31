@@ -1,0 +1,63 @@
+p{
+    color:rgb(0, 0, 0);
+}
+body
+{
+    font-family: Arial, sans-serif;
+    background: color #f0f0f0;
+    color:#333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 900px;
+    flex-direction: column;
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.V8lG0lQwHmTh6Zw-7984lgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+}
+
+header{
+    background-color: rgb(255, 153, 0);
+    color: black;
+    padding: 20px;
+    text-align: center;
+}
+iframe{
+    width: 100%;
+}
+vidosik h1{
+    color: black;
+    text-align: center;
+}
+cite p{
+    text-align: center;
+}
+h1{
+    font-size: 32px;
+    color: #3c3a3a;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 200px);
+    gap: 20px;
+    padding: 20px;
+    max-width: 1000px;
+    width: 100%;
+}
+.card{
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba;
+    background: #fff;
+    transition: transform 0.3s ease;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card img{
+    width: 200px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
